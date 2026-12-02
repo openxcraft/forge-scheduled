@@ -145,6 +145,9 @@ def invoke(task):
     except Exception as exc:
         status = "failed"
         error = str(exc)
+    finally:
+        if task_file.exists():
+            task_file.unlink()
     state.audit({"type": "runner-attempt", "task": task["id"], "started": started, "status": status, "error": error})
     return status == "passed"
 
