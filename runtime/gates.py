@@ -33,8 +33,11 @@ def run_gate(gate_id, timeout=120):
     path = gate_path(gate_id)
     env = os.environ.copy()
     env["FORGE_WORK"] = str(state.WORK)
-    completed = subprocess.run(["bash", str(path)], cwd=str(state.WORK), env=env, text=True, capture_output=True, timeout=timeout)
-    return {"gate": gate_id, "ok": completed.returncode == 0, "stdout": completed.stdout, "stderr": completed.stderr, "code": completed.returncode}
+    try:
+        completed = subprocess.run(["bash", str(path)], cwd=str(state.WORK), env=env, text=True, capture_output=True, timeout=timeout)
+        return {"gate": gate_id, "ok": completed.returncode == 0, "stdout": completed.stdout, "stderr": completed.stderr, "code": completed.returncode}
+    except Exception as exc:
+        return {"gate": gate_id, "ok": False, "stdout": "", "stderr": str(exc), "code": -1}
 
 
 def full_suite():
