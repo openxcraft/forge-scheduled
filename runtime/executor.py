@@ -29,6 +29,13 @@ def expand(value, cycle):
 
 
 def condition_ok(item, cycle):
+    try:
+        return evaluate_condition(item, cycle)
+    except Exception:
+        return False
+
+
+def evaluate_condition(item, cycle):
     item = expand(item, cycle)
     kind = item.get("kind")
     if kind == "exists":
@@ -244,9 +251,22 @@ def backup_file(path, backups):
     backups.append(item)
 
 
+def validate_worker_output(output):
+    schema_path = state.WORK / "schemas" / "worker_output.json"
+    if not schema_path.exists():
+        return []
+    schema = state.read_json(schema_path, None)
+    if schema is None:
+        return []
+    return state.validate_schema(output, schema)
+
+
 def worker_apply(worker):
     paths = worker_paths(worker)
     output = state.read_json(paths["output"], {"changes": []}) or {"changes": []}
+    errors = validate_worker_output(output)
+    if errors:
+        raise RuntimeError("worker output failed schema validation: " + "; ".join(errors))
     backups = []
     for change in output.get("changes", output.get("operations", [])):
         action = expand(change, 0)
