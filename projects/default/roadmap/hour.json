@@ -1,0 +1,22 @@
+{
+  "id": "hour-plan",
+  "period": "hour",
+  "created_at": "2026-12-02T04:09:59Z",
+  "objectives": [
+    "advance project default",
+    "preserve contracts",
+    "keep evidence complete"
+  ],
+  "tasks": [
+    {
+      "id": "hour-step",
+      "title": "advance one atomic task from the day plan",
+      "status": "ready"
+    },
+    {
+      "id": "hour-evidence",
+      "title": "record evidence for the completed step",
+      "status": "ready"
+    }
+  ]
+}

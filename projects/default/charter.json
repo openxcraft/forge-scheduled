@@ -1,0 +1,10 @@
+{
+  "id": "default",
+  "status": "active",
+  "objectives": [
+    "grow the project source tree through scheduled worker cycles",
+    "keep every change gated, contracted, and evidenced",
+    "reach sustained autonomous delivery with rising coverage"
+  ],
+  "created_at": "2026-12-02T04:09:59Z"
+}

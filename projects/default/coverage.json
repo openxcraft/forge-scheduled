@@ -1,0 +1,7 @@
+{
+  "coverage": 100.0,
+  "covered_lines": 3,
+  "total_lines": 3,
+  "measured_by": "stdlib trace",
+  "target": "src/version.py"
+}

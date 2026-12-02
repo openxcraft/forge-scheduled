@@ -1,0 +1,27 @@
+{
+  "id": "year-plan",
+  "period": "year",
+  "created_at": "2026-12-02T04:09:59Z",
+  "objectives": [
+    "advance project default",
+    "preserve contracts",
+    "keep evidence complete"
+  ],
+  "tasks": [
+    {
+      "id": "year-foundation",
+      "title": "establish the core module layout and public interfaces",
+      "status": "ready"
+    },
+    {
+      "id": "year-gates",
+      "title": "keep all core gates green across every cycle",
+      "status": "ready"
+    },
+    {
+      "id": "year-growth",
+      "title": "accumulate tested modules toward the annual size target",
+      "status": "ready"
+    }
+  ]
+}

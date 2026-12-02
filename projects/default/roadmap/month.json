@@ -1,0 +1,27 @@
+{
+  "id": "month-plan",
+  "period": "month",
+  "created_at": "2026-12-02T04:09:59Z",
+  "objectives": [
+    "advance project default",
+    "preserve contracts",
+    "keep evidence complete"
+  ],
+  "tasks": [
+    {
+      "id": "month-modules",
+      "title": "deliver the next planned module increment",
+      "status": "ready"
+    },
+    {
+      "id": "month-coverage",
+      "title": "raise project test coverage",
+      "status": "ready"
+    },
+    {
+      "id": "month-review",
+      "title": "audit contracts and refresh the roadmap",
+      "status": "ready"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "active": "default",
+  "projects": {
+    "default": {
+      "status": "active",
+      "path": "projects/default",
+      "created_at": "2026-12-02T04:09:59Z"
+    }
+  }
+}

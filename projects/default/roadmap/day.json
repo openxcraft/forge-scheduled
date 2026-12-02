@@ -1,0 +1,22 @@
+{
+  "id": "day-plan",
+  "period": "day",
+  "created_at": "2026-12-02T04:09:59Z",
+  "objectives": [
+    "advance project default",
+    "preserve contracts",
+    "keep evidence complete"
+  ],
+  "tasks": [
+    {
+      "id": "day-implement",
+      "title": "implement the next small verified change",
+      "status": "ready"
+    },
+    {
+      "id": "day-test",
+      "title": "extend tests for the changed surface",
+      "status": "ready"
+    }
+  ]
+}
